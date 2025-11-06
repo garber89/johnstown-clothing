@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Clock, Phone, Mail, Star, Sparkles, Shirt, Award } from "lucide-react";
+import Header from "./components/Header";
 
 export default function Home() {
   const brands = [
@@ -48,53 +49,12 @@ export default function Home() {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-red-50">
+    <div className="min-h-screen bg-linear-to-br from-slate-50 to-red-50">
       {/* Header */}
-      <header className="bg-white shadow-sm border-b">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-4">
-              <Image
-                src="https://johnstownclothing.com/images/JCE-logo.png"
-                alt="Johnstown Clothing Exchange"
-                width={200}
-                height={80}
-                priority
-                className="h-16 w-auto"
-              />
-            </div>
-            <nav className="hidden md:flex space-x-8">
-              <a
-                href="#services"
-                className="text-gray-700 hover:text-red-600 font-medium transition-colors"
-              >
-                Services
-              </a>
-              <a
-                href="#brands"
-                className="text-gray-700 hover:text-red-600 font-medium transition-colors"
-              >
-                Brands
-              </a>
-              <a
-                href="#contact"
-                className="text-gray-700 hover:text-red-600 font-medium transition-colors"
-              >
-                Contact
-              </a>
-              <a
-                href="catalog.html"
-                className="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition-colors"
-              >
-                Browse Catalog
-              </a>
-            </nav>
-          </div>
-        </div>
-      </header>
+      <Header />
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-r from-red-800 to-red-900 text-white py-20">
+      <section className="relative bg-linear-to-r from-red-800 to-red-900 text-white py-20">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
@@ -127,7 +87,7 @@ export default function Home() {
       {/* Store Hours */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-gradient-to-r from-red-600 to-red-700 rounded-2xl p-8 text-white text-center">
+          <div className="bg-linear-to-r from-red-600 to-red-700 rounded-2xl p-8 text-white text-center">
             <div className="flex items-center justify-center mb-4">
               <Clock className="w-8 h-8 mr-3" />
               <h2 className="text-3xl font-bold">Store Hours</h2>
@@ -201,8 +161,9 @@ export default function Home() {
                 Bling & Crystals
               </h3>
               <p className="text-gray-600 mb-4">
-                Korean crystals, rhinestuds, Swarovski crystals, and safe "baby
-                bling" options with metallic or holographic vinyl.
+                Korean crystals, rhinestuds, Swarovski crystals, and safe
+                &quot;baby bling&quot; options with metallic or holographic
+                vinyl.
               </p>
             </div>
 
